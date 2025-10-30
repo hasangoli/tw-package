@@ -1,7 +1,7 @@
 {
-  "name": "tw-package",
-  "private": true,
-  "version": "0.0.0",
+  "name": "test-tw-pack",
+  "private": false,
+  "version": "1.0.1",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.es.js",
@@ -15,8 +15,8 @@
     "preview": "vite preview"
   },
   "peerDependencies": {
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0"
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.16",
